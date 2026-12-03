@@ -1,6 +1,6 @@
 ---
 title: 'Footer Main'
-description: 'Footer main is the main section of the footer.'
+description: 'Add copyright text, a footer menu, social icons, and currency or language switchers to the footer main area of the Konte theme.'
 sidebar:
   order: 5
 ---

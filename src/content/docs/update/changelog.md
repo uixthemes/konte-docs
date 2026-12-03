@@ -1,6 +1,6 @@
 ---
 title: 'Update History'
-description: 'Update History in the Konte WordPress theme.'
+description: 'See what changed in each release of the Konte WordPress theme: new features, updates, and bug fixes.'
 sidebar:
   label: 'Changelog'
   order: 3

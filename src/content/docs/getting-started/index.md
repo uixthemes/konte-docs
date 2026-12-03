@@ -1,6 +1,6 @@
 ---
 title: 'Welcome'
-description: 'Welcome to the Konte documentation! Thank you for purchasing Konte - we are very pleased that you have chosen it for your website, and you will not be disappointed!'
+description: 'Get started with the Konte WooCommerce WordPress theme: what you need before you install, and where to find each part of the documentation.'
 sidebar:
   order: 1
 ---
