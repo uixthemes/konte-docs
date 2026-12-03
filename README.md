@@ -72,10 +72,9 @@ pnpm lint:md
 
 ## Deploying
 
-Deploys build the site, `rsync` `./dist/` to the VPS, then purge the Cloudflare cache for `/konte/*`.
+`main` is production. Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site, `rsync`s `./dist/` to the VPS, and purges the Cloudflare cache for `/konte/`. To deploy without pushing, run `gh workflow run deploy.yml` or use **Run workflow** on the **Actions** tab.
 
-- **CI:** `.github/workflows/deploy.yml` — manual `workflow_dispatch` for now; the `push: [main]` trigger is commented out until the secrets are configured. Secrets: `VPS_SSH_HOST`, `VPS_SSH_USER`, `VPS_SSH_KEY`, `VPS_DEPLOY_PATH`, `VPS_SSH_PORT` (optional), `CLOUDFLARE_ZONE_ID`, `CLOUDFLARE_API_TOKEN`.
-- **Local:** `./deploy.sh` — supports `--dry-run` and `--no-build`; set `SSH_TARGET` / `SSH_PORT` / `DEPLOY_PATH` via env or a gitignored `.env`.
+The secrets are shared at the `uixthemes` organization level: `VPS_SSH_HOST`, `VPS_SSH_KEY`, `VPS_KNOWN_HOSTS`, `VPS_SSH_PORT` (optional), `CLOUDFLARE_ZONE_ID`, `CLOUDFLARE_API_TOKEN`.
 
 ## Project structure
 
@@ -88,6 +87,5 @@ Deploys build the site, `rsync` `./dist/` to the VPS, then purge the Cloudflare 
 │   ├── assets/images/            # screenshots
 │   ├── plugins/                  # remark plugins (image alignment)
 │   └── styles/custom.css         # style overrides
-├── deploy.sh                     # manual deploy script
 └── .github/workflows/deploy.yml  # CI deploy
 ```
