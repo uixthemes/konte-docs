@@ -20,6 +20,19 @@ export default defineConfig({
     starlight({
       title: 'Konte Docs',
       description: 'User documentation for the Konte WordPress theme by UIX Themes.',
+      // Default share image for links posted on social media and chat apps.
+      head: [
+        {
+          tag: 'meta',
+          attrs: { property: 'og:image', content: 'https://docs.uix.store/konte/og-image.png' },
+        },
+        { tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
+        { tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },
+        {
+          tag: 'meta',
+          attrs: { name: 'twitter:image', content: 'https://docs.uix.store/konte/og-image.png' },
+        },
+      ],
       customCss: ['./src/styles/custom.css'],
       lastUpdated: true,
       plugins: [starlightImageZoom()],
