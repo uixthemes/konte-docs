@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-User documentation for the Konte WordPress theme, built with **Astro 6 + Starlight 0.39**. Hosted at `https://docs.uix.store/konte/`. Pure static documentation site that mirrors the setup of the `milano-docs` repository.
+User documentation for the Konte WordPress theme, built with **Astro 7 + Starlight 0.43**. Hosted at `https://docs.uix.store/konte/`. Pure static documentation site that mirrors the setup of the `milano-docs` repository.
 
 ## Commands
 
