@@ -6,6 +6,12 @@ sidebar:
   order: 3
 ---
 
+## Version 2.5.4
+
+- Update - Updated Slider Revolution plugin to version 6.8.2.
+- Update - Updated WPBakery Page Builder plugin to version 9.2.
+- Fix - Out-of-date templates of WooCommerce.
+
 ## Version 2.5.3
 
 - Update - Updated Konte Addons plugin to version 2.4.2.
